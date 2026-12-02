@@ -42,6 +42,14 @@ Each file is self-contained with a `Main` method and expected output documented 
 | `Problem 0008.cs` | Pyramid with palindrome rows |
 | `Problem 0009.cs` | Diamond star pattern |
 | `Problem 0017.cs` | Butterfly star pattern |
+| `Problem 0032.cs` | Pascal's Triangle (interactive input) |
+| `Problem 0033.cs` | Right triangle of stars (interactive) |
+| `Problem 0034.cs` | Hollow right triangle of stars |
+| `Problem 0035.cs` | Diamond of palindromic numbers |
+| `Problem 0036.cs` | Hourglass star pattern |
+| `Problem 0037.cs` | Alphabet triangle A–Z (with input validation) |
+| `Problem 0038.cs` | Hollow diamond star pattern |
+| `Problem 0039.cs` | Descending number triangle |
 
 ### 🔷 Matrix / Grid Problems
 | File | Description |
@@ -74,6 +82,22 @@ Each file is self-contained with a `Main` method and expected output documented 
 | `Problem 0028.cs` | Perfect numbers |
 | `Problem 0029.cs` | Harshad (Niven) numbers |
 | `Problem 0030.cs` | Sunny numbers *(in progress)* |
+| `Problem 0031.cs` | Magic numbers |
+
+### 🔷 Searching & Selection
+| File | Description |
+|------|-------------|
+| `Problem 0040.cs` | Binary Search (sort + iterative search, full explanation) |
+| `Problem 0041.cs` | Second Largest & Second Smallest (single-pass + sort approach) |
+
+### 🔷 Array Manipulation (Extended)
+| File | Description |
+|------|-------------|
+| `Problem 0042.cs` | Remove duplicates from array |
+| `Problem 0043.cs` | Rotate array left by K |
+| `Problem 0044.cs` | Rotate array right by K |
+| `Problem 0045.cs` | Merge two sorted arrays (LINQ + manual) |
+| `Problem 0046.cs` | Count frequency of each element |
 
 ---
 
@@ -107,13 +131,30 @@ Each file is self-contained with a `Main` method and expected output documented 
 | 20 | `Problem 0020.cs` | Prime Numbers | ✅ |
 | 21 | `Problem 0021.cs` | Palindrome Numbers | ✅ |
 | 22 | `Problem 0022.cs` | Strong Numbers | ✅ |
+| 23 | `Problem 0023.cs` | Matrix Row/Column Sum | ✅ |
 | 24 | `Problem 0024.cs` | Neon Numbers | ✅ |
 | 25 | `Problem 0025.cs` | Armstrong Numbers | ✅ |
 | 26 | `Problem 0026.cs` | Automorphic Numbers | ✅ |
 | 27 | `Problem 0027.cs` | Spy Numbers | ✅ |
 | 28 | `Problem 0028.cs` | Perfect Numbers | ✅ |
 | 29 | `Problem 0029.cs` | Harshad Numbers | ✅ |
-| 30 | `Problem 0030.cs` | Sunny Numbers | 🚧 |
+| 30 | `Problem 0030.cs` | Sunny Numbers | ✅ |
+| 31 | `Problem 0031.cs` | Magic Numbers | ✅ |
+| 32 | `Problem 0032.cs` | Pascal's Triangle | ✅ |
+| 33 | `Problem 0033.cs` | Star Right Triangle | ✅ |
+| 34 | `Problem 0034.cs` | Hollow Star Triangle | ✅ |
+| 35 | `Problem 0035.cs` | Palindromic Diamond | ✅ |
+| 36 | `Problem 0036.cs` | Hourglass Pattern | ✅ |
+| 37 | `Problem 0037.cs` | Alphabet Triangle | ✅ |
+| 38 | `Problem 0038.cs` | Hollow Diamond | ✅ |
+| 39 | `Problem 0039.cs` | Descending Triangle | ✅ |
+| 40 | `Problem 0040.cs` | Binary Search | ✅ |
+| 41 | `Problem 0041.cs` | Second Largest/Smallest | ✅ |
+| 42 | `Problem 0042.cs` | Remove Duplicates | ✅ |
+| 43 | `Problem 0043.cs` | Rotate Left by K | ✅ |
+| 44 | `Problem 0044.cs` | Rotate Right by K | ✅ |
+| 45 | `Problem 0045.cs` | Merge Sorted Arrays | ✅ |
+| 46 | `Problem 0046.cs` | Count Frequency | ✅ |
 
 </details>
 
